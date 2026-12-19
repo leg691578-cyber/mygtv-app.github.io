@@ -17,13 +17,13 @@
 <p>Si l'utilisateur lie un profil à son compte Google, l'application demande uniquement :</p>
 <ul>
 <li>l'adresse e-mail du compte (pour l'afficher et distinguer les comptes) ;</li>
-<li>l'accès à un dossier caché de Google Drive réservé à My G Tv (<code>drive.appdata</code>). L'application n'a accès à aucun autre fichier du Google Drive.</li>
+<li>l'accès aux seuls fichiers Google Drive créés par My G Tv (<code>drive.file</code>). L'application n'a accès à aucun autre fichier du Google Drive.</li>
 </ul>
-<p>Dans ce dossier, l'application enregistre les favoris et listes, reprises de lecture, historique, recherches et la personnalisation du profil. Ces données sont chiffrées sur l'appareil (AES-256) avec un code connu seulement de l'utilisateur : ni Google ni l'éditeur de l'application ne peuvent les lire. Les fournisseurs IPTV et leurs identifiants ne sont jamais envoyés.</p>
+<p>L'application crée un dossier « My G Tv – synchronisation » dans le Google Drive de l'utilisateur. Dans ce dossier, elle enregistre les favoris et listes, reprises de lecture, historique, recherches et la personnalisation du profil. Ces données sont chiffrées sur l'appareil (AES-256) avec un code connu seulement de l'utilisateur : ni Google ni l'éditeur de l'application ne peuvent les lire. Les fournisseurs IPTV et leurs identifiants ne sont jamais envoyés.</p>
 <p>Ces données ne sont ni vendues, ni partagées, ni utilisées à des fins publicitaires. L'utilisation des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée.</p>
 
 <h2>Supprimer ses données</h2>
-<p>L'utilisateur peut à tout moment ne plus synchroniser un profil (Paramètres › Synchronisation Google Drive), retirer l'accès de My G Tv depuis <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, et effacer les données de l'application dans Google Drive (Paramètres › Gérer les applications › My G Tv › Supprimer les données cachées de l'application).</p>
+<p>L'utilisateur peut à tout moment ne plus synchroniser un profil (Paramètres › Synchronisation Google Drive), retirer l'accès de My G Tv depuis <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, et effacer les données de l'application en supprimant le dossier « My G Tv – synchronisation » de son Google Drive.</p>
 
 <h2>Contact</h2>
 <p><a href="mailto:my_g_tv69@protonmail.com">my_g_tv69@protonmail.com</a></p>
